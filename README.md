@@ -1,3 +1,3 @@
 # Hi, I'm Ananthu
 
-![Lazy-agotchi](tamagotchi.png)
+[Play with my Tamagotchi](https://claude.ai/artifact/CWXcqcVUuWdnQNDLMPYm1b)
